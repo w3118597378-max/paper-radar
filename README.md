@@ -2,6 +2,12 @@
 
 > Research intelligence, made clear.
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Workers-0071e3.svg)](https://paper-radar.w3118597378.workers.dev)
+[![Platform](https://img.shields.io/badge/Platform-Cloudflare%20Workers-f38020.svg)](https://workers.cloudflare.com/)
+[![arXiv](https://img.shields.io/badge/Data%20Source-arXiv-b31b1b.svg)](https://arxiv.org/)
+[![Embedding](https://img.shields.io/badge/Embedding-bge--small--zh--v1.5-34c759.svg)](https://huggingface.co/BAAI/bge-small-zh-v1.5)
+
 **Paper Radar** 是一个论文情报 Agent：输入研究主题，10 分钟掌握该领域一周进展。面向需要持续追踪前沿论文的研究者、工程师与产品经理。
 
 核心差异化：**引用溯源防编造**——所有回答必须附来源论文，检索不到就明确告知，绝不编造。
