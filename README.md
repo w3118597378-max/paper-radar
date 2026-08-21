@@ -12,8 +12,11 @@
 
 核心差异化：**引用溯源防编造**——所有回答必须附来源论文，检索不到就明确告知，绝不编造。
 
-![首页](docs/screenshots/pr-home.png)
-![领域雷达](docs/screenshots/pr-radar.png)
+界面采用“研究情报图谱（Editorial Research Atlas）”视觉方向：先扫趋势，再读连续论文档案，最后回到带引用的证据问答。
+
+![首页入口：主题检索与领域信号图](docs/screenshots/pr-home.png)
+![领域雷达：趋势、关键词与论文档案流](docs/screenshots/pr-radar.png)
+![证据问答：当前论文库的引用问答工作台](docs/screenshots/pr-qa.png)
 
 ## ✨ 功能特性
 
